@@ -1,0 +1,37 @@
+h1,p{
+    color: chocolate;
+}
+#second,third{
+    color: blueviolet;
+}
+.first{
+    color: beige;
+}
+
+.contain{
+    border: solid red  3px;
+    height: 100px;
+    width: 200px;
+    /* padding: 50px 50px 50px 50px; */
+    text-align: center;
+    background-image: url(thankyou.jpg);
+    background-size: cover;
+    box-shadow: 5px 5px 5px red;
+}
+#askk{
+    text-shadow: 50px 50px 100px black;
+}
+#newid{
+    position: sticky;
+    top: 0;
+}
+#contentpre{
+    overflow: auto;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+#twotwozero{
+    display: none;
+}
